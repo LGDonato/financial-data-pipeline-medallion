@@ -1,0 +1,42 @@
+# Ambientes virtuais
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Variaveis de ambiente e credenciais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials/
+secrets/
+
+# Logs e arquivos temporarios
+logs/
+*.log
+tmp/
+temp/
+*.tmp
+
+# Airflow local
+airflow.db
+airflow.cfg
+webserver_config.py
+
+# Docker e sistema operacional
+.docker/
+.DS_Store
+Thumbs.db
+
+# Notebooks e caches locais
+.ipynb_checkpoints/
